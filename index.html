@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdul Azeez Digital — graphic design, website design and email marketing.">
+  <title>Abdul Azeez Digital</title>
+  <style>
+    :root{--blue:#1456b8;--navy:#102b50;--pale:#eef5ff;--ink:#18283d;--muted:#607086}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+    header{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #e7edf5}
+    nav{max-width:1100px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{font-weight:800;color:var(--blue);font-size:1.2rem;text-decoration:none}.links{display:flex;gap:22px;flex-wrap:wrap}.links a{color:var(--navy);text-decoration:none;font-weight:600;font-size:.95rem}
+    .hero{background:linear-gradient(120deg,#f3f8ff,#fff);padding:72px 24px}.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+    .eyebrow{color:var(--blue);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}.hero h1{font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.08;color:var(--navy);margin:12px 0 18px}.hero p{font-size:1.1rem;color:var(--muted);max-width:580px}
+    .photo{width:100%;max-height:560px;object-fit:cover;object-position:center 25%;border-radius:24px;box-shadow:0 18px 45px #16345b24;background:#dce9f8}
+    .btn{display:inline-block;background:var(--blue);color:white;text-decoration:none;padding:13px 22px;border-radius:9px;font-weight:700;margin-top:16px}
+    section{padding:72px 24px}.inner{max-width:1000px;margin:auto}.section-title{text-align:center;color:var(--navy);font-size:2.2rem;margin:0 0 12px}.intro{text-align:center;color:var(--muted);max-width:700px;margin:0 auto 30px}
+    #email-speech{background:var(--pale)}.video-wrap{max-width:850px;margin:30px auto 0;background:#071b35;padding:12px;border-radius:18px;box-shadow:0 16px 40px #16345b20}video{display:block;width:100%;max-height:620px;border-radius:10px;background:#000}
+    .services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}.service{padding:24px;border:1px solid #e4ebf4;border-radius:14px;background:#fff}.service h3{color:var(--blue);margin-top:0}
+    footer{background:var(--navy);color:#fff;text-align:center;padding:28px 20px}
+    @media(max-width:760px){.hero-inner{grid-template-columns:1fr}.hero{padding-top:48px}.photo{max-height:480px}.services{grid-template-columns:1fr}nav{align-items:flex-start;flex-direction:column}.links{gap:14px}}
+  </style>
+</head>
+<body>
+  <header><nav><a class="brand" href="#home">Abdul Azeez Digital</a><div class="links"><a href="#home">Home</a><a href="#email-speech">Email Marketing Speech</a><a href="#services">Services</a><a href="#contact">Contact</a></div></nav></header>
+  <main>
+    <section class="hero" id="home"><div class="hero-inner"><div><div class="eyebrow">Creative digital solutions</div><h1>Helping your business grow online.</h1><p>I'm Abdul Azeez. I help businesses build a stronger online presence through graphic design, website design, email marketing and Google Business Profile support.</p><a class="btn" href="#contact">Let's work together</a></div><div><img class="photo" src="assets/abdul-azeez-portrait.png" alt="Abdul Azeez portrait"></div></div></section>
+    <section id="email-speech"><div class="inner"><h2 class="section-title">Email Marketing Speech</h2><p class="intro">Discover how effective email marketing can help businesses connect with customers, build trust and generate more opportunities.</p><div class="video-wrap"><video controls playsinline preload="metadata"><source src="assets/email-marketing-speech.mp4" type="video/mp4">Your browser does not support HTML video. Please use a modern browser.</video></div></div></section>
+    <section id="services"><div class="inner"><h2 class="section-title">My Services</h2><p class="intro">Practical digital services to help your brand look professional and reach more customers.</p><div class="services"><article class="service"><h3>Graphic Design</h3><p>Clean, engaging designs for your brand and promotions.</p></article><article class="service"><h3>Website Design</h3><p>Professional websites that present your business clearly.</p></article><article class="service"><h3>Email Marketing</h3><p>Email campaigns that help you communicate with your audience.</p></article><article class="service"><h3>Google Business Profile</h3><p>Support to improve how customers find your business on Google.</p></article></div></div></section>
+    <section id="contact"><div class="inner"><h2 class="section-title">Let's Work Together</h2><p class="intro">Have a project or want to improve your business online? Get in touch and let's discuss your goals.</p></div></section>
+  </main>
+  <footer>© <span id="year"></span> Abdul Azeez Digital. All rights reserved.</footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
